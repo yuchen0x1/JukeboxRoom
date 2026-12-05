@@ -22,7 +22,7 @@
     "@capacitor/android": "^7.2.0",
     "@capacitor/app": "^7.0.1",
     "@capacitor/core": "^8.6.3",
-    "@capacitor/ios": "^7.6.8",
+    "@capacitor/ios": "^9.0.0",
     "@mediapipe/tasks-vision": "^1.2.3",
     "@react-three/fiber": "^9.8.2",
     "lucide-react": "^1.82.0",
