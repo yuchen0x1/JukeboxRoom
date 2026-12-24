@@ -422,7 +422,7 @@ OpenMusic 已经具备较完整的“多人在线听歌房”前台体验：房�
 | 外部依据 | AzuraCast 后台支持周期自动备份、一次性备份、下载，并提供 Docker 备份/恢复命令（S14）；Navidrome 提供 cron-like 自动备份与保留数量（S25）。 |
 | 开发内容 | 备份清单、数据库 dump、Redis 快照协调、配置脱敏导出、本地媒体元数据备份、校验和、加密、保留策略、恢复演练、版本兼容检查和升级前快照。 |
 | 代码改造点 | 任务中心注册备份/校验/清理；后台增加备份管理；部署目录增加 Compose、备份和恢复脚本；应用启动执行 schema 兼容检查。 |
-| 新增模块 | `server/backup/`、`deploy/docker-compose.yml`、`scripts/backup.*`、`scripts/restore.*`、后台备份页。 |
+| 新增模块 | `server/backup/`、`docker-compose.yml`、`scripts/backup.*`、`scripts/restore.*`、后台备份页。 |
 | 新增配置 | `BACKUP_PATH`、`BACKUP_SCHEDULE`、`BACKUP_RETENTION_DAYS`、`BACKUP_ENCRYPTION_KEY`、`BACKUP_INCLUDE_MEDIA`、`UPDATE_CHECK_ENABLED`。 |
 | 验收标准 | 可从空环境恢复用户、房间配置、歌单和任务记录；备份有校验和且可加密；定期恢复演练有记录；失败不会删除上一份有效备份。 |
 
